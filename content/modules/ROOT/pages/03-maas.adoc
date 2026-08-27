@@ -1,0 +1,32 @@
+= Verify MaaS generation
+
+Use the *Terminal* tab to inspect the deployment configuration without exposing
+the virtual key:
+
+[source,bash,subs="attributes+"]
+----
+oc -n {project_name} get deployment enterprise-rag-intel-continuum-api \
+  -o json | jq -r '.spec.template.spec.containers[0].env[].name'
+----
+
+The output should include:
+
+* `GENERATION_ENDPOINT`
+* `GENERATION_MODEL`
+* `GENERATION_API_TYPE`
+* `GENERATION_API_KEY`
+
+Check the non-sensitive health metadata:
+
+[source,bash,subs="attributes+"]
+----
+oc -n {project_name} exec deployment/enterprise-rag-intel-continuum-api -- \
+  curl -s http://localhost:8080/health
+----
+
+Verify that `generation_api_type` is `openai`, `generation_configured` is
+`true`, and `generation_model` is `{maas_model}`.
+
+The Helm test used during deployment also calls the MaaS `/v1/models` endpoint
+with the virtual key. It accepts MaaS base URLs both with and without a trailing
+`/v1`.

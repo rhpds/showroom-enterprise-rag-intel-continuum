@@ -1,0 +1,21 @@
+= Explore the RAG pipeline
+
+Open the *Enterprise RAG* tab. The application starts with sample documents so
+you can test the pipeline immediately.
+
+In *Ask a Question*, enter:
+
+[source,text]
+----
+How does Intel Xeon support retrieval workloads in a RAG pipeline?
+----
+
+Select *Ask* and review three parts of the response:
+
+* The answer is grounded in retrieved document chunks.
+* Source rows identify the documents used as context.
+* Pipeline steps report retrieval and generation timing separately.
+
+The retrieval stages execute in the application namespace. Generation is sent
+to the per-environment MaaS allocation rather than deploying a large language
+model in your project.

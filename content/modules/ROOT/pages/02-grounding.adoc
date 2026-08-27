@@ -1,0 +1,27 @@
+= Test grounding and citations
+
+Open *Upload Documents* in the Enterprise RAG application and add a small test
+document.
+
+Filename:: `continuum-policy.txt`
+
+Content::
+
+[source,text]
+----
+The Continuum project requires every generated answer to cite retrieved source
+material. Deployment validation is performed on OpenShift 4.22.
+----
+
+After indexing the document, ask:
+
+[source,text]
+----
+Which OpenShift version does the Continuum project validate?
+----
+
+Confirm that the response mentions OpenShift 4.22 and that
+`continuum-policy.txt` appears in the source list.
+
+This demonstrates the central RAG behavior: the model receives retrieved
+context and the application returns the evidence alongside the answer.

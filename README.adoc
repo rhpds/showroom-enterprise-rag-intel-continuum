@@ -1,0 +1,9 @@
+= Enterprise RAG on Intel -- Showroom
+
+Hands-on RHDP lab content for the
+https://github.com/rhpds/enterprise-rag-intel-continuum[Enterprise RAG Intel Continuum]
+quickstart.
+
+The lab targets Red Hat OpenShift 4.22 and Red Hat OpenShift AI 3.latest.
+Retrieval runs locally on Intel Xeon while answer generation uses the
+OpenAI-compatible RHDP MaaS allocation supplied to each environment.

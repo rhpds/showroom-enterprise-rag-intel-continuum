@@ -1,0 +1,17 @@
+---
+name: modules
+version: master
+title: Enterprise RAG on Intel
+start_page: index.adoc
+nav:
+  - modules/ROOT/nav.adoc
+
+asciidoc:
+  attributes:
+    user: user1
+    password: openshift
+    openshift_console_url: '%openshift_console_url%'
+    openshift_api_url: '%openshift_api_url%'
+    project_name: '%project_name%'
+    enterprise_rag_url: '%enterprise_rag_url%'
+    maas_model: '%maas_model%'

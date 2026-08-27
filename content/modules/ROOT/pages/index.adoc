@@ -1,0 +1,21 @@
+= Enterprise RAG across the Intel inference continuum
+
+In this lab you will use a source-grounded Retrieval-Augmented Generation
+(RAG) application on Red Hat OpenShift 4.22 and Red Hat OpenShift AI 3.latest.
+
+The application divides the pipeline into two execution layers:
+
+* Intel Xeon performs document chunking, local embeddings, vector search, and
+  application processing.
+* RHDP MaaS provides the OpenAI-compatible generation endpoint for
+  `{maas_model}`. The exact inference hardware is determined by the service
+  backing that model allocation.
+
+== What you will do
+
+. Explore the deployed RAG application.
+. Add a document and test source-grounded answers.
+. Inspect citations and pipeline timing.
+. Verify that the application is configured for RHDP MaaS.
+
+Use the *Enterprise RAG* tab to begin.
