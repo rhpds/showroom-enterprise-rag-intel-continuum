@@ -1,0 +1,19 @@
+---
+type: showroom
+default_width: 40
+persist_url_state: true
+
+view_switcher:
+  enabled: true
+  default_mode: split
+
+tabs:
+  - name: Enterprise RAG
+    url: '${enterprise_rag_url}'
+
+  - name: Terminal
+    path: /terminal
+    port: 443
+
+  - name: OpenShift Console
+    url: '${openshift_console_url}'

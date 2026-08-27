@@ -1,0 +1,14 @@
+= Conclusion
+
+You deployed and exercised an enterprise RAG pipeline that combines local
+retrieval on Intel Xeon with generation through RHDP MaaS.
+
+You verified that:
+
+* Documents are chunked, indexed, and retrieved inside the application.
+* Answers include the source material used for grounding.
+* The application receives an OpenAI-compatible MaaS endpoint and virtual key.
+* The environment targets OpenShift 4.22 and OpenShift AI 3.latest.
+
+The application source is available at
+https://github.com/rhpds/enterprise-rag-intel-continuum[].
